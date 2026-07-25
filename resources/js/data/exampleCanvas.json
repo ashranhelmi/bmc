@@ -1,44 +1,333 @@
 {
-  "businessName": "Example: a subscription coffee delivery service",
+  "businessName": "Example: Kopi Senja (made-up café), adding office catering",
   "notes": [
-    { "id": "ex-1", "section": "key_partners", "body": "Local single-origin roasters — supply the actual beans", "color": "#2a78d6", "author_name": "Alex", "sort_order": 0 },
-    { "id": "ex-2", "section": "key_partners", "body": "Regional courier network — weekly delivery logistics", "color": "#eb6834", "author_name": "Sam", "sort_order": 1 },
-    { "id": "ex-3", "section": "key_partners", "body": "Subscription billing platform (e.g. Stripe) — recurring payments", "color": "#1baf7a", "author_name": "Jordan", "sort_order": 2 },
-
-    { "id": "ex-4", "section": "key_activities", "body": "Roasting & quality control", "color": "#2a78d6", "author_name": "Alex", "sort_order": 0 },
-    { "id": "ex-5", "section": "key_activities", "body": "Curating each month's box — tasting & sourcing new roasters", "color": "#eb6834", "author_name": "Sam", "sort_order": 1 },
-    { "id": "ex-6", "section": "key_activities", "body": "Customer support & subscription management", "color": "#1baf7a", "author_name": "Jordan", "sort_order": 2 },
-
-    { "id": "ex-7", "section": "key_resources", "body": "Roasting equipment & production space", "color": "#2a78d6", "author_name": "Alex", "sort_order": 0 },
-    { "id": "ex-8", "section": "key_resources", "body": "Subscriber taste-profile database", "color": "#eb6834", "author_name": "Sam", "sort_order": 1 },
-    { "id": "ex-9", "section": "key_resources", "body": "Brand, packaging design & courier contracts", "color": "#1baf7a", "author_name": "Jordan", "sort_order": 2 },
-
-    { "id": "ex-10", "section": "value_propositions", "body": "Fresh beans delivered before you run out", "color": "#2a78d6", "author_name": "Alex", "sort_order": 0 },
-    { "id": "ex-11", "section": "value_propositions", "body": "Discover a new independent roaster every month", "color": "#eb6834", "author_name": "Sam", "sort_order": 1 },
-    { "id": "ex-12", "section": "value_propositions", "body": "Recommendations tailored to your own taste profile", "color": "#1baf7a", "author_name": "Jordan", "sort_order": 2 },
-
-    { "id": "ex-13", "section": "customer_relationships", "body": "Personal roast recommendations via a short taste quiz", "color": "#2a78d6", "author_name": "Alex", "sort_order": 0 },
-    { "id": "ex-14", "section": "customer_relationships", "body": "Community tasting events, in-person & virtual", "color": "#eb6834", "author_name": "Sam", "sort_order": 1 },
-    { "id": "ex-15", "section": "customer_relationships", "body": "Self-serve pause / skip / swap from your account", "color": "#1baf7a", "author_name": "Jordan", "sort_order": 2 },
-
-    { "id": "ex-16", "section": "channels", "body": "Website & mobile app — direct signup", "color": "#2a78d6", "author_name": "Alex", "sort_order": 0 },
-    { "id": "ex-17", "section": "channels", "body": "Instagram & word-of-mouth referrals", "color": "#eb6834", "author_name": "Sam", "sort_order": 1 },
-    { "id": "ex-18", "section": "channels", "body": "Pop-up stalls at local weekend markets", "color": "#1baf7a", "author_name": "Jordan", "sort_order": 2 },
-
-    { "id": "ex-19", "section": "customer_segments", "body": "Home coffee enthusiasts", "color": "#2a78d6", "author_name": "Alex", "sort_order": 0 },
-    { "id": "ex-20", "section": "customer_segments", "body": "Small offices wanting quality coffee", "color": "#eb6834", "author_name": "Sam", "sort_order": 1 },
-    { "id": "ex-21", "section": "customer_segments", "body": "Gift buyers — one-off boxes for birthdays etc.", "color": "#1baf7a", "author_name": "Jordan", "sort_order": 2 },
-
-    { "id": "ex-22", "section": "revenue_streams", "body": "Monthly subscription fee — the core recurring revenue", "color": "#2a78d6", "author_name": "Alex", "sort_order": 0 },
-    { "id": "ex-23", "section": "revenue_streams", "body": "One-off gift boxes", "color": "#eb6834", "author_name": "Sam", "sort_order": 1 },
-    { "id": "ex-24", "section": "revenue_streams", "body": "Branded merchandise — grinders, mugs, filters", "color": "#1baf7a", "author_name": "Jordan", "sort_order": 2 },
-
-    { "id": "ex-25", "section": "cost_structure", "body": "Green bean sourcing — cost of goods sold", "color": "#2a78d6", "author_name": "Alex", "sort_order": 0 },
-    { "id": "ex-26", "section": "cost_structure", "body": "Shipping & packaging per box", "color": "#eb6834", "author_name": "Sam", "sort_order": 1 },
-    { "id": "ex-27", "section": "cost_structure", "body": "Marketing & customer acquisition spend", "color": "#1baf7a", "author_name": "Jordan", "sort_order": 2 },
-
-    { "id": "ex-28", "section": "freeform", "body": "Open question: should we add a decaf-only tier?", "color": "#eda100", "author_name": "Alex", "sort_order": 0 },
-    { "id": "ex-29", "section": "freeform", "body": "Idea to explore: bulk plans for local offices", "color": "#e87ba4", "author_name": "Sam", "sort_order": 1 },
-    { "id": "ex-30", "section": "freeform", "body": "Reminder: revisit pricing once we hit 500 subscribers", "color": "#4a3aa7", "author_name": "Jordan", "sort_order": 2 }
+    {
+      "id": "ex-1",
+      "section": "key_partners",
+      "body": "Local coffee roaster: fresh beans every week",
+      "color": "#2a78d6",
+      "author_name": "Aina",
+      "sort_order": 0
+    },
+    {
+      "id": "ex-2",
+      "section": "key_partners",
+      "body": "Payment provider for card and QR payments",
+      "color": "#1baf7a",
+      "author_name": "Farid",
+      "sort_order": 1
+    },
+    {
+      "id": "ex-3",
+      "section": "key_partners",
+      "body": "Office catering: a delivery rider for morning drop-offs",
+      "color": "#2a78d6",
+      "author_name": "Aina",
+      "sort_order": 2,
+      "pic": "Aina"
+    },
+    {
+      "id": "ex-4",
+      "section": "key_partners",
+      "body": "Office catering: building managers who can introduce us to tenants",
+      "color": "#eb6834",
+      "author_name": "Mei",
+      "sort_order": 3
+    },
+    {
+      "id": "ex-5",
+      "section": "key_activities",
+      "body": "Choose beans and test new drinks each season",
+      "color": "#2a78d6",
+      "author_name": "Aina",
+      "sort_order": 0
+    },
+    {
+      "id": "ex-6",
+      "section": "key_activities",
+      "body": "Keep the menu, prices and online orders up to date",
+      "color": "#1baf7a",
+      "author_name": "Farid",
+      "sort_order": 1
+    },
+    {
+      "id": "ex-7",
+      "section": "key_activities",
+      "body": "Post on social media and reply to customers",
+      "color": "#eb6834",
+      "author_name": "Mei",
+      "sort_order": 2
+    },
+    {
+      "id": "ex-8",
+      "section": "key_activities",
+      "body": "Train the team to remember regulars and their orders",
+      "color": "#e87ba4",
+      "author_name": "Ravi",
+      "sort_order": 3
+    },
+    {
+      "id": "ex-9",
+      "section": "key_activities",
+      "body": "Office catering: plan menus and pack orders before 8 am",
+      "color": "#eb6834",
+      "author_name": "Mei",
+      "sort_order": 4,
+      "pic": "Ravi"
+    },
+    {
+      "id": "ex-10",
+      "section": "key_resources",
+      "body": "Online ordering page and loyalty card",
+      "color": "#1baf7a",
+      "author_name": "Farid",
+      "sort_order": 0
+    },
+    {
+      "id": "ex-11",
+      "section": "key_resources",
+      "body": "Café space with a small kitchen",
+      "color": "#2a78d6",
+      "author_name": "Aina",
+      "sort_order": 1
+    },
+    {
+      "id": "ex-12",
+      "section": "key_resources",
+      "body": "A friendly team that regulars know by name",
+      "color": "#e87ba4",
+      "author_name": "Ravi",
+      "sort_order": 2
+    },
+    {
+      "id": "ex-13",
+      "section": "key_resources",
+      "body": "Office catering: a second coffee machine for busy mornings",
+      "color": "#1baf7a",
+      "author_name": "Farid",
+      "sort_order": 3,
+      "pic": "Aina"
+    },
+    {
+      "id": "ex-14",
+      "section": "value_propositions",
+      "body": "Good coffee at a fair price, five minutes from the office",
+      "color": "#2a78d6",
+      "author_name": "Aina",
+      "sort_order": 0
+    },
+    {
+      "id": "ex-15",
+      "section": "value_propositions",
+      "body": "A calm place to work, meet or take a break",
+      "color": "#e87ba4",
+      "author_name": "Ravi",
+      "sort_order": 1
+    },
+    {
+      "id": "ex-16",
+      "section": "value_propositions",
+      "body": "Office catering: breakfast and coffee for the whole team in one order",
+      "color": "#eb6834",
+      "author_name": "Mei",
+      "sort_order": 2
+    },
+    {
+      "id": "ex-17",
+      "section": "value_propositions",
+      "body": "Office catering: one monthly bill, no petty cash",
+      "color": "#1baf7a",
+      "author_name": "Farid",
+      "sort_order": 3
+    },
+    {
+      "id": "ex-18",
+      "section": "customer_relationships",
+      "body": "Regulars are greeted by name",
+      "color": "#e87ba4",
+      "author_name": "Ravi",
+      "sort_order": 0
+    },
+    {
+      "id": "ex-19",
+      "section": "customer_relationships",
+      "body": "Order ahead, skip the queue",
+      "color": "#1baf7a",
+      "author_name": "Farid",
+      "sort_order": 1
+    },
+    {
+      "id": "ex-20",
+      "section": "customer_relationships",
+      "body": "Office catering: one contact person for each company",
+      "color": "#eb6834",
+      "author_name": "Mei",
+      "sort_order": 2
+    },
+    {
+      "id": "ex-21",
+      "section": "channels",
+      "body": "The café counter",
+      "color": "#1baf7a",
+      "author_name": "Farid",
+      "sort_order": 0
+    },
+    {
+      "id": "ex-22",
+      "section": "channels",
+      "body": "Instagram and Google Maps",
+      "color": "#eb6834",
+      "author_name": "Mei",
+      "sort_order": 1
+    },
+    {
+      "id": "ex-23",
+      "section": "channels",
+      "body": "Office catering: tasting boxes for nearby offices",
+      "color": "#eb6834",
+      "author_name": "Mei",
+      "sort_order": 2
+    },
+    {
+      "id": "ex-24",
+      "section": "channels",
+      "body": "Office catering: a simple order form shared by WhatsApp",
+      "color": "#2a78d6",
+      "author_name": "Aina",
+      "sort_order": 3,
+      "pic": "Mei"
+    },
+    {
+      "id": "ex-25",
+      "section": "customer_segments",
+      "body": "Office workers nearby",
+      "color": "#2a78d6",
+      "author_name": "Aina",
+      "sort_order": 0
+    },
+    {
+      "id": "ex-26",
+      "section": "customer_segments",
+      "body": "Students who need a place to study",
+      "color": "#eb6834",
+      "author_name": "Mei",
+      "sort_order": 1
+    },
+    {
+      "id": "ex-27",
+      "section": "customer_segments",
+      "body": "Families on weekends",
+      "color": "#e87ba4",
+      "author_name": "Ravi",
+      "sort_order": 2
+    },
+    {
+      "id": "ex-28",
+      "section": "customer_segments",
+      "body": "Office catering: companies with 20 to 100 staff",
+      "color": "#2a78d6",
+      "author_name": "Aina",
+      "sort_order": 3
+    },
+    {
+      "id": "ex-29",
+      "section": "revenue_streams",
+      "body": "Drinks and food at the counter",
+      "color": "#1baf7a",
+      "author_name": "Farid",
+      "sort_order": 0
+    },
+    {
+      "id": "ex-30",
+      "section": "revenue_streams",
+      "body": "Beans and brewing sets to take home",
+      "color": "#eb6834",
+      "author_name": "Mei",
+      "sort_order": 1
+    },
+    {
+      "id": "ex-31",
+      "section": "revenue_streams",
+      "body": "Office catering: weekly breakfast packages",
+      "color": "#2a78d6",
+      "author_name": "Aina",
+      "sort_order": 2,
+      "pic": "Mei"
+    },
+    {
+      "id": "ex-32",
+      "section": "revenue_streams",
+      "body": "Weekend coffee classes",
+      "color": "#e87ba4",
+      "author_name": "Ravi",
+      "sort_order": 3
+    },
+    {
+      "id": "ex-33",
+      "section": "cost_structure",
+      "body": "Beans, milk and ingredients",
+      "color": "#2a78d6",
+      "author_name": "Aina",
+      "sort_order": 0
+    },
+    {
+      "id": "ex-34",
+      "section": "cost_structure",
+      "body": "Rent, power and equipment",
+      "color": "#1baf7a",
+      "author_name": "Farid",
+      "sort_order": 1
+    },
+    {
+      "id": "ex-35",
+      "section": "cost_structure",
+      "body": "Office catering: packaging and delivery",
+      "color": "#eb6834",
+      "author_name": "Mei",
+      "sort_order": 2,
+      "pic": "Farid"
+    },
+    {
+      "id": "ex-36",
+      "section": "cost_structure",
+      "body": "Staff wages and training",
+      "color": "#2a78d6",
+      "author_name": "Aina",
+      "sort_order": 3
+    },
+    {
+      "id": "ex-37",
+      "section": "freeform",
+      "body": "Idea: a stamp card that works for the café and office orders",
+      "color": "#e87ba4",
+      "author_name": "Ravi",
+      "sort_order": 0
+    },
+    {
+      "id": "ex-38",
+      "section": "freeform",
+      "body": "Open question: how early can the kitchen start on weekdays?",
+      "color": "#1baf7a",
+      "author_name": "Farid",
+      "sort_order": 1,
+      "pic": "Aina"
+    },
+    {
+      "id": "ex-39",
+      "section": "freeform",
+      "body": "Reminder: compare the profit on one catering box with one table",
+      "color": "#eb6834",
+      "author_name": "Mei",
+      "sort_order": 2
+    },
+    {
+      "id": "ex-40",
+      "section": "freeform",
+      "body": "Next: offer a free tasting to three offices this month",
+      "color": "#2a78d6",
+      "author_name": "Aina",
+      "sort_order": 3,
+      "pic": "Aina"
+    }
   ]
 }
