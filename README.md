@@ -4,7 +4,7 @@ An interactive, multiplayer Business Model Canvas tool for live, in-person works
 
 **Live site:** [gvapp.sitemys.com/bmc](https://gvapp.sitemys.com/bmc/) · **Setup guide:** [gvapp.sitemys.com/bmc/content/setup-guide](https://gvapp.sitemys.com/bmc/content/setup-guide)
 
-![Board canvas](https://gvapp.sitemys.com/bmc/assets/screenshots/board-canvas.png)
+![Board canvas](https://gvapp.sitemys.com/bmc/assets/screenshots/board-canvas.png?v=20261230b)
 
 ## Not a Developer? Just Want to Run a Workshop?
 
